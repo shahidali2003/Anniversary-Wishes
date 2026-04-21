@@ -126,6 +126,51 @@ export default function App() {
           </span>
           <span className="heart-icon text-[#e8608e] text-lg sm:text-xl">♥</span>
         </div>
+
+
+{/* cards */}
+<div className="max-w-[650px] w-full mx-auto mb-12 sm:mb-16 px-4">
+  <div className="relative bg-[rgba(255,255,255,0.05)] border border-[rgba(201,168,76,.35)] rounded-2xl px-5 py-6 sm:px-8 sm:py-8 md:px-10 md:py-10 backdrop-blur-md shadow-xl">
+
+    {/* top decorative line */}
+    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-[2px] bg-[#c9a84c]" />
+
+    <h3 className="text-[#f7e6b0] text-lg sm:text-xl mb-5 sm:mb-6 font-['Cinzel_Decorative']">
+      💌 Anniversary Wishes
+    </h3>
+
+    <p className="text-[#fce8f3] leading-[1.8] text-[14px] sm:text-[16px] font-['Playfair_Display']">
+      Happy Anniversary Bhaiya & Bhabhi,
+      
+      <br /><br />
+      
+      Aap dono ko dil se bahut bahut badhai. Allah kare aap dono hamesha khush rahein 
+      aur aapki jodi hamesha salamat rahe. Aapke beech hamesha pyaar, respect aur 
+      understanding bani rahe.
+
+      <br /><br />
+
+      I will pray of almighty for your good health, happiness and long life together. 
+      Be happy together and keep spreading love and positivity around you. 
+      Make sure this day becomes truly special for both of you and create beautiful memories together.
+
+      <br /><br />
+
+      Best wishes always.
+    </p>
+
+    {/* Signature */}
+    <div className="mt-6 sm:mt-8 text-right">
+      <p className="text-[#c9a84c] font-semibold tracking-wide">
+        — Shahid Ali
+      </p>
+    </div>
+
+  </div>
+</div>
+   
+
+
         <div className="flex items-center gap-3 mb-7">
           <div className="orn-line h-px w-16 sm:w-20" />
           <div className="w-[7px] h-[7px] bg-[#c9a84c] rotate-45" style={{ boxShadow: "0 0 8px rgba(201,168,76,.7)" }} />
