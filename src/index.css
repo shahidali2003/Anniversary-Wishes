@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&family=Cinzel+Decorative:wght@400&display=swap');
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #060008; overflow-x: hidden; }
+
+.star {
+  animation: twinkle var(--d) ease-in-out infinite alternate;
+  opacity: 0;
+}
+@keyframes twinkle {
+  0% { opacity: 0; transform: scale(.5); }
+  100% { opacity: var(--o); transform: scale(1.3); }
+}
+
+.petal { animation: floatPetal linear infinite; opacity: 0; }
+@keyframes floatPetal {
+  0% { transform: translateY(-30px) rotate(0deg); opacity: 0; }
+  10% { opacity: .65; }
+  90% { opacity: .35; }
+  100% { transform: translateY(110vh) rotate(400deg); opacity: 0; }
+}
+
+.heart-icon { animation: heartbeat 2.2s ease-in-out infinite; }
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+}
+
+.golden-line {
+  background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+}
+.orn-line { background: linear-gradient(90deg, transparent, rgba(201,168,76,.5)); }
+.orn-line-r { background: linear-gradient(90deg, rgba(201,168,76,.5), transparent); }
+
+.arr-down { animation: bounce 2s ease-in-out infinite; }
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(7px); }
+}
+
+.bubble {
+  background: radial-gradient(circle at 30% 30%, rgba(255,200,230,.35), rgba(180,130,220,.12));
+  border: 1px solid rgba(255,200,230,.25);
+  animation: bubbleRise linear forwards;
+}
+.rose-float { animation: bubbleRise linear forwards; opacity: 0; }
+@keyframes bubbleRise {
+  0% { transform: translateY(0) scale(0); opacity: 0; }
+  10% { opacity: 1; transform: scale(1); }
+  90% { opacity: .75; }
+  100% { transform: translateY(-115vh) scale(.4); opacity: 0; }
+}
+
+@keyframes overlayIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cardPop {
+  from { opacity: 0; transform: scale(.45) translateY(50px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes rotatePop {
+  from { opacity: 0; transform: scale(0) rotate(-220deg); }
+  to { opacity: 1; transform: scale(1) rotate(0); }
+}
